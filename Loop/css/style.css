@@ -1,0 +1,378 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+html,
+body {
+    height: 100%;
+    min-height: 100%;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: "Montserrat", sans-serif;
+}
+main {
+    flex-grow: 1;
+}
+.header-body ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+
+
+
+}
+.container {
+    max-width: 1110px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/*------------section delivery-----------------*/
+.delivery {
+    background: #212121;
+    color: #fff;
+    text-align: center;
+}
+.delivery .container {
+    padding-top: 80px;
+    padding-bottom: 59px;
+}
+.delivery__title {
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-bottom: 23px;
+}
+.delivery__title span {
+    font-weight: normal;
+}
+.delivery__text{
+    font-size: 21px;
+}
+/*----------section man-woman-------------------*/
+
+.man-woman {
+    background: linear-gradient(90deg, #f9f6f1 0%, #f9f6f1 50%, #f9e0e0 50%, #f9e0e0 100%);
+}
+
+.man-woman .container {
+    display: flex;
+    flex-direction: row;
+}
+.man,
+.woman {
+    width: 50%;
+    padding-top: 60px;
+    padding-bottom: 58px;
+}
+
+.man {
+    background: url(../img/man.png) no-repeat;
+    background-position-x: right;
+    background-position-y: bottom;
+}
+.woman {
+    background: url(../img/woman.png) no-repeat;
+    background-position-x: right;
+    background-position-y: bottom;
+    padding-left: 35px;
+}
+
+.man-woman h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+.man-woman h2 span {
+    font-weight: normal;
+}
+
+.man-woman p {
+    font-weight: 200;
+}
+
+.man-woman a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #D7B399;
+    width: 80px;
+    height: 30px;
+    margin-top: 40px;
+}
+.man-woman a:hover {
+    background: #947762;
+}
+/* new */
+.new .container {
+    padding-top: 193px;
+    padding-bottom: 107px;
+    text-align: center;
+}
+.new h2 {
+    font-size: 36px;
+    text-transform: uppercase;
+}
+.new button {
+    width: 220px;
+    height: 55px;
+    background-color: #D7B399;
+    color: white;
+    text-transform: uppercase;
+    font-size: 16px;
+    border: none;
+    font-family: "Montserrat", sans-serif;
+}
+/* кнопка */
+.new button:focus {
+    background-color: #212121;
+}
+
+.catalog {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.card image {
+    width: 85%;
+}
+
+.card {
+    border: #D7B399 3px solid;
+    width: 255px;
+    min-height: 350px;
+    padding: 22px 0 25px;
+}
+
+.card h3 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+.card-price {
+    color: #D7B399;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.header-menu {
+    display: flex;
+}
+
+.header-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    max-width: 1200px;
+    padding: 20px 0;
+}
+
+.header-body li {
+    cursor: pointer;
+    transition: .3s ease-in-out;
+}
+
+.header-body li:hover {
+    color: #947762;
+}
+
+.discounts button {
+    width: 220px;
+    height: 55px;
+    background-color: #D7B399;
+    color: white;
+    text-transform: uppercase;
+    font-size: 16px;
+    border: none;
+    font-family: "Montserrat", sans-serif;
+}
+
+.discounts h2 {
+    padding: 50px 0;
+    font-size: 55px;
+}
+
+.section-banner .container { 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+} 
+
+.discounts p {
+    font-size: 30px;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.shoes {    
+    position: relative;
+}
+
+.price {
+    position: absolute;
+    right: 0;
+}
+
+.red {
+    color: red;
+    font-size: 51px;
+    font-weight: 600;
+}
+
+.black {
+    display: flex;
+    color: black;
+    font-size: 21px;
+    font-weight: 600;
+    text-decoration: line-through;
+    justify-content: end;
+}
+
+.pepe {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+}
+
+.copy {
+    padding: 30px 0;
+}
+
+
+.footer-logo img {
+    display: flex;
+    position: absolute;
+}
+
+.footer-menu {
+    background-color: #212121;
+    padding: 73px;
+}
+
+.footer-logo p {
+    color: #ffffff;
+    display: flex;
+    position: relative;
+    top: 152px;
+}
+
+.footer-menu li {
+    color:#ffffff;
+
+}
+
+.footer-menu h1 {
+    color: #ffffff;
+    margin-bottom: 21px;
+}
+
+.footer-menu .container {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 500px;
+
+}
+
+.footer-menu .container li {
+    font-size: 16px;
+    padding: 10px 0;
+}
+
+.footer-menu .container h1 {
+    font-size: 16px;
+    text-transform: uppercase;
+
+}
+
+.footer-menu .container .ul-footer img{
+    display: flex;
+    position: absolute;
+}
+
+.footer-menu .ul-footer li{
+    display: flex;
+    position: relative;
+    left: 30px;
+    bottom: 14px;
+}
+
+.text-dress p {
+    font-size: 26px;
+    display: block;
+    position: absolute;
+    z-index: 2;
+    bottom: 20%;
+    text-transform: uppercase;
+}
+
+.dress1 {
+    display: flex, block;
+    position: relative;
+    z-index: 1;
+}
+
+.dress3 {
+    display: flex;
+    padding-left: 270px;
+    padding-right: 270px;
+    /* padding: 0 500px; */
+    align-items: center;
+}
+
+.dress4 {
+    display: flex;
+    /* padding: 0 500px; */
+    padding-left: 270px;
+    padding-right: 270px;
+}
+
+.subscribe {
+    background-color: #212121;
+    padding: 70px 0;
+}
+
+.subscribe-container {
+    display: flex;
+    justify-content: center;
+}
+
+.subscribe h1 {
+    text-transform: uppercase;
+    font-size: 37px;
+    color: #f9e0e0;
+    padding-right: 60px;
+}
+
+.subscribe input {
+    width: 255px;
+    height: 40px;
+    background-color: #f9e0e0;
+    color: black;
+    border: gray 1px solid;
+    font-family: "Montserrat", sans-serif;
+    padding: 0 20px;
+}
+
+.subscribe button {
+    width: 185px;
+    height: 40px;
+    background-color: #D7B399;
+    color: white;
+    text-transform: uppercase;
+    font-size: 14px;
+    border: gray 1px solid;
+    font-family: "Montserrat", sans-serif;
+    margin-left: 35px;
+}
+
+
